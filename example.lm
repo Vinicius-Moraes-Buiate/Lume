@@ -1,0 +1,19 @@
+func main() -> int {
+    string nome = "Lume";
+    int vida = 100;
+
+    print("Olá, {nome}!");
+    print("Vida inicial: {vida}");
+
+    for (int i = 0; i < 3; i++) {
+        vida -= 10;
+    }
+
+    if (vida > 0) {
+        print("Vida final: {vida}");
+    } else {
+        print("Fim de jogo");
+    }
+
+    return 0;
+}
